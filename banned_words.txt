@@ -1,0 +1,6 @@
+# One word or phrase per line. Lines starting with # are ignored.
+hack
+malware
+exploit
+ransomware
+phishing
